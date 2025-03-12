@@ -7,7 +7,7 @@
 ```
 get /otter/canal/destinations/template_dest/1001/cursor
 
-# set上述key的value示例，仅需设置journalName + position即可，但要保证journalName文件在OSS上存在，OSS列表请前往阿里云RDS实例详情页 > 备份恢复 > 基础备份列表 > 日志备份 中查看
+# set上述key的value示例，需设置journalName + position + timestamp，但要保证journalName文件在OSS上存在，OSS列表请前往阿里云RDS实例详情页 > 备份恢复 > 基础备份列表 > 日志备份 中查看
 
 {"@type":"com.alibaba.otter.canal.protocol.position.LogPosition","identity":{"slaveId":-1,"sourceAddress":{"address":"rm-bp1v****ab60.mysql.rds.aliyuncs.com","port":3306}},"postion":{"gtid":"","included":false,"journalName":"mysql-bin.003515","position":4,"timestamp":1234567890000}}
 ```
